@@ -1,0 +1,184 @@
+:root {
+    --primary-color: #131313;
+    --secondary-color: #d62506;
+    --accent-color: #24eb9f;
+
+    --primary-bg: #ffefef;
+
+    --primary-text: #ffffff;
+
+    --primary-font: 'Times New Roman', Times, serif;
+    --secondary-font: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: var(--primary-bg);
+    overflow-x: hidden;
+    font-size: 5vw;
+}
+
+.welcome-section {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 5vh 2vw;
+}
+
+.welcome-section h1 {
+    font-size: 5em;
+    color: var(--primary-color);
+    letter-spacing: 0.001em;
+    font-family: var(--primary-font);
+
+}
+
+.welcome-section h1 span {
+    display: inline-block;
+}
+
+.reveal-section {
+    /* min-height: 100vh; */
+    height: auto;
+    width: 100%;
+    background-color: var(--primary-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-text);
+    padding: 10vh 0;
+    gap: 1em;
+}
+
+.reveal-section div {
+    font-family: var(--secondary-font);
+    
+    height: auto;
+}
+.reveal-section div h1 {
+    line-height: 1em;
+}
+.reveal-section h1 {
+    font-size: clamp(3vw 5em 5vw);
+}
+
+.reveal-section div:last-child h3 {
+    text-align: center;
+}
+
+.reveal-section .line {
+    margin-top: 10vh;
+    padding: 10px 28px;
+    background-color: #3d3d3d76;
+    border-radius: 34px;
+}
+
+
+.motive-section {
+    height: auto;
+    width: 100%;
+    padding: 8vh 2vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    
+}
+
+.motive-section .name h1 {
+    padding: 8px 12px;
+    border-radius: 8px;
+    background-color: var(--accent-color);
+    color: #343434;
+    display: inline;
+    font-family: var(--secondary-font);
+}
+
+.motive-section .para {
+    margin-top: 1em;
+}
+
+.motive-section .para h2 {
+    font-family: var(--secondary-font);
+    color: #2C0000;
+}
+
+.motive-section .wishing {
+    margin-top: 2em;
+}
+
+.motive-section .wishing h1 {
+    background-color: none;
+    /* color: #343434; */
+    display: block;
+    font-family: var(--secondary-font);
+    text-align: center;
+    color: var(--primary-color);
+}
+
+.shayri {
+    height:auto;
+    width: 100%;
+    background-color: var(--primary-color);
+    color: var(--primary-text);
+    font-family: var(--secondary-font);
+    padding: 5vh 2vw;
+}
+
+.shayri h4 {
+    font-family: var(--primary-font);
+    text-align: right;
+}
+.shayri h2 {
+    font-family: var(--primary-font);
+    padding: 8px 12px;
+    text-align: right;
+    border-radius: 8px;
+    background-color: var(--accent-color);
+    color: #343434;
+    display: inline-flex;
+    margin-top: 20px;
+}
+
+.shayri p {
+    font-size: 0.6em;
+    margin-top: 1em;
+}
+
+@media only screen and (max-width: 640px) {
+    .shayri p {
+        font-size: 0.7em;
+    }
+}
+@media only screen and (max-width: 434px) {
+    .shayri p {
+        font-size: 0.85em;
+    }
+}
+
+footer {
+    height: 150px;
+    width: 100%;
+    background-color: var(--primary-color);
+    border-top: 1px var(--accent-color) solid;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 2vh 2vw;
+}
+
+footer h4 {
+    font-size: 0.5em;
+    color: var(--primary-text);
+    font-family: var(--secondary-font);
+}
